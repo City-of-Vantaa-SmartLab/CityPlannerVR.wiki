@@ -14,3 +14,7 @@ Editor
 Standalone
 - Make sure VR headset and both controllers are on.
 - Open standalone program and follow instruction above starting from third point
+
+Notes: When playing a multiplayer game using internet match, clients will timeout after some minutes. Unity has a bandwidth limiter for games not yet released. https://forum.unity.com/threads/matchmaker-client-timeout.342745/
+
+Using LAN Match avoids this issue.
